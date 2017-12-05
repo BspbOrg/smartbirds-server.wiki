@@ -8,3 +8,7 @@
     1. Create stats model
     2. Create view migration based on the model
     3. Include in statistics task
+3. Update `user_stats` view to include data from new form
+4. Add form to web app
+5. Add form to mobile app
+6. Add form stats to public web pages
