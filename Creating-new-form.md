@@ -4,6 +4,8 @@
     2. Create action to expose the model
     2. Create routes to new action
     3. Create seed to import nomenclatures
+    4. Create fixture
+    5. Create test
 2. Create form stats
     1. Create stats model
     2. Create view migration based on the model
