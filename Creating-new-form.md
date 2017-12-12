@@ -14,3 +14,11 @@
 4. Add form to web app
 5. Add form to mobile app
 6. Add form stats to public web pages
+    1. Create public detail page for the form
+    2. Add language translations to `i18n/bg.json`
+    3. Add link to public detail page from `layout/navbar`
+    4. Add state for the public detail page
+    5. Add link from home page `home`
+    6. Create homemap in `directives/homemap`
+    7. Add retrieve of stat model in `client/scripts/services/api.js`
+
