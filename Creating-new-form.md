@@ -12,6 +12,10 @@
     3. Include in statistics task
 3. Update `user_stats` view to include data from new form
 4. Add form to web app
+    1. Add to internal menu `layout.html`
+    2. Define the new form in `configs/forms.js`
+    3. Create model for the form in `models/`
+    4. Create list and detail views in `monitorings/`
 5. Add form to mobile app
 6. Add form stats to public web pages
     1. Create public detail page for the form
