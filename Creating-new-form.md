@@ -1,7 +1,6 @@
 1. Create form
     1. Create form definition
     1. Create table migration based on the model
-    2. Create action to expose the model
     2. Create routes to new action
     3. Create seed to import nomenclatures
     4. Create fixture
