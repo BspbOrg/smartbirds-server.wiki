@@ -12,6 +12,7 @@
 3. Update `user_stats` view to include data from new form
 4. Add form to web app
     1. Add to internal menu `layout.html`
+    1. Add to dashboard `dashboard.html`
     2. Define the new form in `configs/forms.js`
     3. Create model for the form in `models/`
     4. Create list and detail views in `monitorings/`
