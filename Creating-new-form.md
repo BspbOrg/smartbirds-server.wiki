@@ -13,7 +13,7 @@
     - [ ] Define the new form in `configs/forms.js`
     - [ ] Create model for the form in `models/`
     - [ ] Add to dashboard `dashboard.html`
-    - [ ] Add to internal menu `layout.html`
+    - [ ] Add to internal menu `sidebar.html`
     - [ ] Create list and detail views in `monitorings/`
     - [ ] Add state for the public detail page `configs/states.js`
     - [ ] Add retrieve of stat model in `services/api.js`
