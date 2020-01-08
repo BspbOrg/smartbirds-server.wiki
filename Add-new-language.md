@@ -1,0 +1,1 @@
+- Define the new language in config/languages.js
