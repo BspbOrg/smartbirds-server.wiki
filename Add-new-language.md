@@ -1,1 +1,5 @@
 - Define the new language in config/languages.js
+- Add the new language in nomenclature model
+- Create a migration for altering nomenclature model and insert new labels
+- Add the language in species model
+- Create a migration for altering species model and insert new labels
